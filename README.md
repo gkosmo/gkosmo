@@ -1,17 +1,24 @@
 # GKOSMO 
 
-                                     Hey there, I'm Gkosmo
+` Hey, I'm George (gkosmo) `
  
 ![Zuko-Hi](https://i.imgur.com/9xo6l7z.gif)
 
-## What to say ? 
 
- So I have a social science background. Yet now I'm deep into software engineering. 
-I'm mainly working at Nodalview (proptech) currently. I was part of the amazing team that is @thoughtbot. I taught and I was a dev at the wonderful bootcamp @lewagon. I love ruby, enjoy javascript, practice python and forgot c++. 
+Senior software developer based in Brussels. 
+15 years across Ruby, JS, React Native — currently at @cowboy.
 
-## Anything worth your time ? 
+Previously: 
+senior dev @thoughtbot, 
+lead teacher @lewagon  (trained ~500 devs, launched the Brussels Data Science bootcamp).
 
- I have fun writing useless websites. Here's one of my favourites: 
+I came to code from sociology and psychology, which is why I tend to 
+care about the problem before the stack.
+I write Ruby for fun, 
+JS because I have to, and I've been building small AI tools —
 
-[My Rick and Morty Bot](rick-n-morty.website) 
+mostly in Ruby, because someone should.
 
+🇬🇧 🇫🇷 🇩🇪 🇬🇷 — happy to work across European markets.
+
+→ Writing: gkosmo.eu

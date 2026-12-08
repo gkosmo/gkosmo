@@ -13,6 +13,6 @@ Previously: CTO @ Yuman, senior dev @thoughtbot, lead teacher @lewagon Brussels 
 
 I came to code from sociology and psychology, which is why I tend to care about the problem before the stack. I write Ruby for fun, JS because I have to.
 
-🇬🇧 🇫🇷 🇩🇪 🇬🇷 — happy to work across European markets.
+🇬🇧 🇫🇷 🇩🇪 🇬🇷
 
 → Writing: gkosmo.eu
